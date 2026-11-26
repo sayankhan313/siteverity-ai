@@ -1,0 +1,28 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+.next/
+out/
+dist/
+coverage/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Credentials
+*.pem
+*.key
